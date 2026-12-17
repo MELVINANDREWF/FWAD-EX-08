@@ -34,5 +34,9 @@ PROGRAM :
 
 OUTPUT:
 
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 104654" src="https://github.com/user-attachments/assets/ee6ddbda-44ad-46e3-a916-5d4fd6ea773d" />
+
+
 RESULT:
 A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.
